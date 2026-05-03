@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mango DB Exercise</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+        }
+        .endpoint {
+            background: #ecf0f1;
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 5px;
+            border-left: 4px solid #3498db;
+        }
+        .endpoint a {
+            text-decoration: none;
+            color: #2980b9;
+            font-weight: bold;
+        }
+        .endpoint a:hover {
+            color: #3498db;
+        }
+        .description {
+            color: #7f8c8d;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🥭 Mango DB Exercise</h1>
+        <p>Welcome to the MongoDB Exercise deployed on Vercel! This is a simple Express.js application that demonstrates MongoDB integration.</p>
+        
+        <h2>Available Endpoints:</h2>
+        
+        <div class="endpoint">
+            <a href="/api">GET /api</a>
+            <div class="description">API information and available endpoints</div>
+        </div>
+        
+        <div class="endpoint">
+            <a href="/books">GET /books</a>
+            <div class="description">Get all books from the MongoDB database</div>
+        </div>
+        
+        <div class="endpoint">
+            <a href="/test">GET /test</a>
+            <div class="description">Test endpoint to verify server is working</div>
+        </div>
+        
+        <h2>Features:</h2>
+        <ul>
+            <li>Express.js serverless functions</li>
+            <li>MongoDB integration with Mongoose</li>
+            <li>RESTful API endpoints</li>
+            <li>CORS enabled for cross-origin requests</li>
+            <li>Deployed on Vercel</li>
+        </ul>
+        
+        <p><em>Built with ❤️ using Node.js, Express.js, MongoDB, and Vercel</em></p>
+    </div>
+</body>
+</html>
